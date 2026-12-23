@@ -1,0 +1,250 @@
+{
+ "retrieved": "2026-12-22",
+ "sources": {
+  "friedman": "https://erich-friedman.github.io/packing/trees/ (k=4 lower bounds, n<=50)",
+  "iss_integer": "https://infinitesearchspace.com/api/contest/orchard",
+  "iss_algebraic": "https://infinitesearchspace.com/api/contest/orchard-algebraic"
+ },
+ "table": {
+  "21": {
+   "friedman": 24,
+   "iss_integer": 24,
+   "iss_algebraic": 24,
+   "max": 24
+  },
+  "22": {
+   "friedman": 28,
+   "iss_integer": 26,
+   "iss_algebraic": 28,
+   "max": 28
+  },
+  "23": {
+   "friedman": 28,
+   "iss_integer": 28,
+   "iss_algebraic": 28,
+   "max": 28
+  },
+  "24": {
+   "friedman": 31,
+   "iss_integer": 31,
+   "iss_algebraic": 29,
+   "max": 31
+  },
+  "25": {
+   "friedman": 33,
+   "iss_integer": 32,
+   "iss_algebraic": 32,
+   "max": 33
+  },
+  "26": {
+   "friedman": 36,
+   "iss_integer": 34,
+   "iss_algebraic": 33,
+   "max": 36
+  },
+  "27": {
+   "friedman": 39,
+   "iss_integer": 37,
+   "iss_algebraic": 37,
+   "max": 39
+  },
+  "28": {
+   "friedman": 42,
+   "iss_integer": 39,
+   "iss_algebraic": 42,
+   "max": 42
+  },
+  "29": {
+   "friedman": 43,
+   "iss_integer": 42,
+   "iss_algebraic": 42,
+   "max": 43
+  },
+  "30": {
+   "friedman": 45,
+   "iss_integer": 44,
+   "iss_algebraic": 43,
+   "max": 45
+  },
+  "31": {
+   "friedman": 48,
+   "iss_integer": 46,
+   "iss_algebraic": 45,
+   "max": 48
+  },
+  "32": {
+   "friedman": 51,
+   "iss_integer": 48,
+   "iss_algebraic": 47,
+   "max": 51
+  },
+  "33": {
+   "friedman": 54,
+   "iss_integer": 51,
+   "iss_algebraic": 49,
+   "max": 54
+  },
+  "34": {
+   "friedman": 58,
+   "iss_integer": 53,
+   "iss_algebraic": 52,
+   "max": 58
+  },
+  "35": {
+   "friedman": 60,
+   "iss_integer": 56,
+   "iss_algebraic": 56,
+   "max": 60
+  },
+  "36": {
+   "friedman": 63,
+   "iss_integer": 59,
+   "iss_algebraic": 63,
+   "max": 63
+  },
+  "37": {
+   "friedman": 66,
+   "iss_integer": 62,
+   "iss_algebraic": 63,
+   "max": 66
+  },
+  "38": {
+   "friedman": 70,
+   "iss_integer": 64,
+   "iss_algebraic": 64,
+   "max": 70
+  },
+  "39": {
+   "friedman": 73,
+   "iss_integer": 67,
+   "iss_algebraic": 65,
+   "max": 73
+  },
+  "40": {
+   "friedman": 80,
+   "iss_integer": 69,
+   "iss_algebraic": 70,
+   "max": 80
+  },
+  "41": {
+   "friedman": 80,
+   "iss_integer": 72,
+   "iss_algebraic": 72,
+   "max": 80
+  },
+  "42": {
+   "friedman": 81,
+   "iss_integer": 74,
+   "iss_algebraic": 75,
+   "max": 81
+  },
+  "43": {
+   "friedman": 83,
+   "iss_integer": 77,
+   "iss_algebraic": 78,
+   "max": 83
+  },
+  "44": {
+   "friedman": 86,
+   "iss_integer": 80,
+   "iss_algebraic": 81,
+   "max": 86
+  },
+  "45": {
+   "friedman": 87,
+   "iss_integer": 83,
+   "iss_algebraic": 84,
+   "max": 87
+  },
+  "46": {
+   "friedman": 90,
+   "iss_integer": 86,
+   "iss_algebraic": 87,
+   "max": 90
+  },
+  "47": {
+   "friedman": 92,
+   "iss_integer": 89,
+   "iss_algebraic": 89,
+   "max": 92
+  },
+  "48": {
+   "friedman": 96,
+   "iss_integer": 93,
+   "iss_algebraic": 96,
+   "max": 96
+  },
+  "49": {
+   "friedman": 97,
+   "iss_integer": 96,
+   "iss_algebraic": 97,
+   "max": 97
+  },
+  "50": {
+   "friedman": 100,
+   "iss_integer": 99,
+   "iss_algebraic": 98,
+   "max": 100
+  },
+  "51": {
+   "friedman": null,
+   "iss_integer": 102,
+   "iss_algebraic": 100,
+   "max": 102
+  },
+  "52": {
+   "friedman": null,
+   "iss_integer": 106,
+   "iss_algebraic": 103,
+   "max": 106
+  },
+  "53": {
+   "friedman": null,
+   "iss_integer": 109,
+   "iss_algebraic": 107,
+   "max": 109
+  },
+  "54": {
+   "friedman": null,
+   "iss_integer": 113,
+   "iss_algebraic": 110,
+   "max": 113
+  },
+  "55": {
+   "friedman": null,
+   "iss_integer": 116,
+   "iss_algebraic": 114,
+   "max": 116
+  },
+  "56": {
+   "friedman": null,
+   "iss_integer": 119,
+   "iss_algebraic": 117,
+   "max": 119
+  },
+  "57": {
+   "friedman": null,
+   "iss_integer": 122,
+   "iss_algebraic": 120,
+   "max": 122
+  },
+  "58": {
+   "friedman": null,
+   "iss_integer": 125,
+   "iss_algebraic": 123,
+   "max": 125
+  },
+  "59": {
+   "friedman": null,
+   "iss_integer": 128,
+   "iss_algebraic": 126,
+   "max": 128
+  },
+  "60": {
+   "friedman": null,
+   "iss_integer": 131,
+   "iss_algebraic": 129,
+   "max": 131
+  }
+ }
+}
