@@ -34,6 +34,10 @@ We provide exact algebraic witnesses improving the collated finite lower-bound b
    ```
    (or `python3 verify.py`)
 
+## Pictures
+
+Pictures of the 30 improved configurations are in [`figures/`](figures/README.md).
+
 ## Scope and limitations
 - **What IS proved/verified:** Exact finite lower bounds $t_4(n) \ge k$ for all $n \in [21, 60]$ via exact algebraic arithmetic (zero floats), including 30 improvements over the collated baseline (`baseline.json`). Every configuration is certified to have no five collinear points, no coincident points, and exact 4-point line count $t_4(P)$.
 - **What is NOT claimed:** This submission does **not** address the asymptotic conjecture $t_4(n) = o(n^2)$. Note that a December 2026 Lean 4 proof of the asymptotic statement (`ThVerg/erdos-101-102-104-588-655-lean`, unreviewed) has been reported elsewhere; our finite lower bounds are statements about individual $n$ and are independent of the asymptotic status.
